@@ -1,4 +1,4 @@
-<h1 align="center">HI 👋, I'M M HARIESH MATHES</h1>
+<h1 align="center">HI 👋, I'M M HARIESH MATHESH</h1>
 
 <h3 align="center">
 🚀 Computer Science Engineering Student | Future Data Engineer | Full Stack Developer(vibe coder)
